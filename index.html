@@ -4,40 +4,94 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Grupo de Achadinhos no WhatsApp</title>
+<meta name="claude:search" content="Página de entrada de um grupo gratuito de achadinhos e ofertas no WhatsApp. A pessoa lê os benefícios do grupo e toca num botão verde para entrar. Visual simples, fundo pêssego claro, estilo link na bio.">
 <meta property="og:title" content="Achadinhos da Lu — grupo grátis no WhatsApp">
 <meta name="description" content="Ofertas selecionadas todos os dias, direto no seu WhatsApp. Grátis.">
 <style>
   :root { --verde:#25D366; --escuro:#1b1b1f; --laranja:#ff6a3d; }
   * { box-sizing:border-box; margin:0; padding:0; }
   body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:#fff7f2; color:var(--escuro);
-         min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px; }
+         min-height:100vh; display:flex; align-items:center; justify-content:center; padding:20px; }
   .card { max-width:420px; width:100%; text-align:center; }
-  .emoji { font-size:56px; }
-  h1 { font-size:30px; line-height:1.15; margin:12px 0 10px; }
+  .emoji { font-size:48px; }
+  h1 { font-size:28px; line-height:1.15; margin:10px 0 8px; }
   h1 span { color:var(--laranja); }
-  p.sub { font-size:17px; color:#555; margin-bottom:22px; }
-  ul { list-style:none; text-align:left; background:#fff; border-radius:16px; padding:18px 20px; margin-bottom:24px;
-       box-shadow:0 4px 18px rgba(0,0,0,.06); }
-  li { font-size:16px; padding:7px 0; }
+  p.sub { font-size:16px; color:#555; margin-bottom:16px; }
   a.btn { display:block; background:var(--verde); color:#fff; font-size:20px; font-weight:700; text-decoration:none;
           padding:18px; border-radius:999px; box-shadow:0 6px 20px rgba(37,211,102,.35); }
   a.btn:active { transform:scale(.98); }
-  small { display:block; margin-top:18px; font-size:12px; color:#888; line-height:1.5; }
+  .ajuda { display:none; margin-top:14px; background:#fff; border:2px dashed #ffb199; border-radius:14px; padding:12px 14px;
+           font-size:15px; text-align:left; line-height:1.45; }
+  .ajuda b { color:var(--laranja); }
+  .ajuda a { color:#128C7E; font-weight:700; word-break:break-all; }
+  ul { list-style:none; text-align:left; background:#fff; border-radius:16px; padding:14px 18px; margin:18px 0 14px;
+       box-shadow:0 4px 18px rgba(0,0,0,.06); }
+  li { font-size:15px; padding:5px 0; }
+  .ex { background:#fff; border-radius:16px; padding:12px 16px; text-align:left; box-shadow:0 4px 18px rgba(0,0,0,.06); }
+  .ex h2 { font-size:14px; color:#888; font-weight:600; margin-bottom:6px; text-transform:uppercase; letter-spacing:.04em; }
+  .ex div { display:flex; justify-content:space-between; font-size:15px; padding:5px 0; border-top:1px solid #f3eee9; }
+  .ex div:first-of-type { border-top:none; }
+  .ex b { color:var(--laranja); white-space:nowrap; margin-left:10px; }
+  small { display:block; margin-top:14px; font-size:12px; color:#888; line-height:1.5; }
 </style>
 </head>
 <body>
   <main class="card">
     <div class="emoji">🛍️</div>
     <h1>Achadinhos <span>todo dia</span> no seu WhatsApp</h1>
-    <p class="sub">A gente garimpa as ofertas e você só escolhe.</p>
+    <p class="sub">A gente garimpa as ofertas e você só escolhe. Grátis.</p>
+
+    <!-- Link de convite do grupo (trocar CODIGO aqui e no script quando o grupo encher) -->
+    <a class="btn" id="entrar" href="https://chat.whatsapp.com/HAvdsptcMznKJPdWec2fX6">Entrar no grupo grátis 👉</a>
+
+    <div class="ajuda" id="ajuda">
+      <b>Não abriu o WhatsApp?</b> Toque nos <b>3 pontinhos (•••)</b> lá em cima e escolha
+      <b>"Abrir no navegador"</b>, depois toque no botão verde de novo.<br><br>
+      Ou copie este link e cole no WhatsApp:<br>
+      <a href="https://chat.whatsapp.com/HAvdsptcMznKJPdWec2fX6">chat.whatsapp.com/HAvdsptcMznKJPdWec2fX6</a>
+    </div>
+
     <ul>
       <li>✅ Ofertas selecionadas todos os dias</li>
       <li>✅ Casa, cozinha, beleza, moda e eletrônicos</li>
       <li>✅ Só administradores postam, sem bagunça</li>
-      <li>✅ Grátis, e você sai quando quiser</li>
+      <li>✅ Você sai quando quiser</li>
     </ul>
-    <a class="btn" href="https://chat.whatsapp.com/HAvdsptcMznKJPdWec2fX6">Entrar no grupo grátis</a>
-    <small>Grupo independente, sem vínculo oficial com as lojas divulgadas.</small>
+
+    <section class="ex">
+      <h2>Achados que já passaram no grupo</h2>
+      <div><span>🎧 Fone Bluetooth anti-ruído</span><b>R$ 42,90</b></div>
+      <div><span>🧴 Protetor solar facial FPS 70</span><b>R$ 44,90</b></div>
+      <div><span>🫙 Kit potes de vidro herméticos</span><b>R$ 44,51</b></div>
+      <div><span>🍰 Batedeira de mão 7 velocidades</span><b>R$ 63,99</b></div>
+    </section>
+
+    <small>Preços do dia em que foram postados; podem mudar. Grupo independente, sem vínculo oficial com as lojas divulgadas.</small>
   </main>
+<script>
+  // Dentro do Facebook/Instagram o link https às vezes não abre o app.
+  // Primeiro tenta abrir o WhatsApp direto; se a página continuar visível, usa o link normal e mostra a ajuda.
+  (function () {
+    var CODIGO = "HAvdsptcMznKJPdWec2fX6";
+    var web = "https://chat.whatsapp.com/" + CODIGO;
+    var app = "whatsapp://chat?code=" + CODIGO;
+    var btn = document.getElementById("entrar");
+    var ajuda = document.getElementById("ajuda");
+    var noApp = /FBAN|FBAV|FB_IAB|Instagram/i.test(navigator.userAgent || "");
+    btn.addEventListener("click", function (e) {
+      e.preventDefault();
+      var saiu = false;
+      var marca = function () { if (document.hidden) saiu = true; };
+      document.addEventListener("visibilitychange", marca);
+      window.location.href = noApp ? app : web;
+      setTimeout(function () {
+        if (!saiu && !document.hidden) {
+          if (noApp) window.location.href = web;
+          ajuda.style.display = "block";
+        }
+      }, 1600);
+    });
+  })();
+</script>
 </body>
 </html>
